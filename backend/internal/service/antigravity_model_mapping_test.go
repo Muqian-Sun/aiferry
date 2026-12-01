@@ -152,6 +152,13 @@ func TestAntigravityGatewayService_GetMappedModel(t *testing.T) {
 			expected:       "gemini-3-flash",
 		},
 
+		{
+			name:           "默认映射透传 - gemini-4-hydrogen",
+			requestedModel: "gemini-4-hydrogen",
+			accountMapping: nil,
+			expected:       "gemini-4-hydrogen",
+		},
+
 		// 4. 未在默认映射中的模型返回空字符串（不支持）
 		{
 			name:           "未知模型 - claude-unknown 返回空",
